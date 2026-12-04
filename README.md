@@ -1,8 +1,8 @@
 ## Hey there! 👋
 
-I'm Jelisej, a **Software and Information Engineering** graduate from Novi Sad, Serbia. Backend development is what I enjoy most, but I'm also drawn to full-stack work, QA, DevOps, and cybersecurity.
+I'm Jelisej, a **Software and Information Engineering** graduate from Novi Sad, Serbia. Backend development is what I enjoy most, but I'm also drawn to full-stack work, QA, DevOps, Cybersecurity and AI/ML.
 
-I'm looking for **Junior or Internship** opportunities. I'm open to remote work worldwide, hybrid or on-site in Novi Sad and Belgrade, as well as relocation to the US or Europe for the right opportunity.
+I'm looking for **Junior or Internship** opportunities. I'm open to remote work worldwide, hybrid or on-site in Novi Sad and Belgrade, as well as relocation for the right opportunity.
 
 ---
 
@@ -25,7 +25,7 @@ I'm looking for **Junior or Internship** opportunities. I'm open to remote work 
   </p>
  
   <a href="http://www.github.com/jelisejtomic">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=jelisejtomic&stroke=ffffff&background=000000&ring=f97316&fire=f97316&currStreakNum=ffffff&currStreakLabel=f97316&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true&v=1" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=jelisejtomic&stroke=ffffff&background=000000&ring=f97316&fire=f97316&currStreakNum=ffffff&currStreakLabel=f97316&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" />
   </a>
 </details>
 
